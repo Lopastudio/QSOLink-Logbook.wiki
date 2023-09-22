@@ -1,5 +1,5 @@
 Welcome to the **QSOLink-Logbook** wiki!
 
-This wiki page will walk you through all parts of the software. 
+This wiki page will guide you through all aspects of the software.
 
-And also, this Wiki is in progress of writing.
+Please note that this Wiki is a work in progress and is currently being written.
